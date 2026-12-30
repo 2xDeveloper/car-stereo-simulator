@@ -5,7 +5,7 @@ A fake Bluetooth car stereo, all in software. A Linux virtual machine takes over
 I built it because an app of mine worked at home and broke in a friend's car, and I had no way to see what the car saw.
 
 ```mermaid
-flowchart LR
+flowchart TB
     phone[iPhone] <-- "Bluetooth: music, calls, buttons" --> car
     subgraph vm [Ubuntu VM]
         car[BlueZ and PipeWire] --> brain[fakecar.py]
