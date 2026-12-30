@@ -1,5 +1,7 @@
 # Car stereo simulator
 
+[![tests](https://github.com/2xDeveloper/car-stereo-simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/2xDeveloper/car-stereo-simulator/actions/workflows/tests.yml)
+
 A fake Bluetooth car stereo, all in software. A Linux virtual machine takes over the PC's Bluetooth adapter and shows up on an iPhone as a car, so audio apps can be tested at a desk instead of in a parked car.
 
 I built it because an app of mine worked at home and broke in a friend's car, and I had no way to see what the car saw.
