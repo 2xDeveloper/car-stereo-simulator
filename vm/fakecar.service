@@ -1,0 +1,11 @@
+[Unit]
+Description=Fake car stereo (HTTP :8088)
+After=pipewire.service wireplumber.service
+
+[Service]
+ExecStart=/usr/bin/python3 %h/fakecar.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target

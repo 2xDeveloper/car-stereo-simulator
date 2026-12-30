@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+recordings/
+*.wav
+vm.env
+id_carsim*
+known_hosts
